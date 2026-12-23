@@ -1,49 +1,46 @@
-<h1 align="center">👋 Hi, I'm Mohammed BOULOUD</h1>
-<h3 align="center">Engineering Student at Hassania School of Public Works (EHTP) 🇲🇦</h3>
+# Mohammed BOULOUD
 
-<p align="center">
-  <a href="mailto:bouloud94@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://bld933.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=flat&logo=google-chrome&logoColor=white" />
-  </a>
+### Engineering student building useful systems at the edge of software, security, and data
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://bld933.github.io/portfolio/)
+[![Email](https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:bouloud94@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8)](https://github.com/BLD933)
+
+I’m a **2nd-year engineering student at EHTP Casablanca** based in Morocco. I like understanding systems from the inside out — from a clean API and a reliable database to a debugger, a binary, or a reverse-engineering tool.
+
+## What I work on
+
+- **Software engineering:** full-stack applications, APIs, automation, and developer tooling
+- **Systems & security:** C/C++, Linux, reverse engineering, Frida, CTFs, and exploit development
+- **Data & geospatial:** QGIS, photogrammetry, geodesy, and spatial analysis
+- **Currently learning:** DevOps, distributed systems, and applied AI
+
+## Featured work
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [ATS](https://github.com/BLD933/ATS) | Resume parsing and candidate gap analysis with an AI-assisted scoring workflow | Java · Spring Boot · Docker |
+| [AI Job Scraper](https://github.com/BLD933/job-scraper) | Collects job listings, scores them against a resume, and produces readable reports | Python · SQLite · OpenRouter |
+| [Kōnane](https://github.com/BLD933/konane-game) | A board game implemented with both terminal and graphical interfaces | C++ · ncurses · SDL |
+| [qgis_mcp_server](https://github.com/BLD933/qgis_mcp_server) | Geospatial tooling connecting QGIS workflows with an MCP server | Python · QGIS |
+| [ZygiskFrida](https://github.com/BLD933/ZygiskFrida) | Android instrumentation and runtime analysis experiments | Android · Frida |
+
+[See all repositories →](https://github.com/BLD933?tab=repositories)
+
+## Tools I use
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,typescript,javascript,react,nodejs,spring,docker,postgres,linux,git&theme=dark" alt="Python, C++, Java, TypeScript, JavaScript, React, Node.js, Spring, Docker, PostgreSQL, Linux, and Git" />
 </p>
 
----
+## A few things I value
 
-### ✨ About Me
+- Readable code over clever code.
+- Reproducible experiments over hand-wavy demos.
+- Understanding the failure mode before reaching for a fix.
 
-- 🎓 **2nd year** engineering student at **EHTP Casablanca**
-- 💻 Passionate about **web development**, **software engineering**, and **Cloud technologies**
-- 🌱 Continuously learning: **DevOps**, **Distributed Systems**, **AI**
-- 📍 Based in **Casablanca, Morocco**
+## Let’s connect
 
-### 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-</p>
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BLD933&theme=radical" width="100%" />
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BLD933&theme=radical" width="45%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BLD933&theme=radical" width="45%" />
-</p>
-
-### 📫 Contact
-
-- **Email**: [bouloud94@gmail.com](mailto:bouloud94@gmail.com)
-- **Portfolio**: [bld933.github.io/portfolio](https://bld933.github.io/portfolio/)
+- **Email:** [bouloud94@gmail.com](mailto:bouloud94@gmail.com)
+- **Portfolio:** [bld933.github.io/portfolio](https://bld933.github.io/portfolio/)
+- **GitHub:** [@BLD933](https://github.com/BLD933)
